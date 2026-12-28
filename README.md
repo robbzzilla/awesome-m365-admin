@@ -43,6 +43,7 @@ Rules for this list: every link was opened and checked when added, nothing paid-
 - [Message header analyzer](https://mha.azurewebsites.net/) - Microsoft's open-source header analyser.
 - [Control outbound forwarding](https://learn.microsoft.com/defender-office-365/outbound-spam-policies-external-email-forwarding) - automatic external forwarding policy.
 - [Exchange Online PowerShell](https://learn.microsoft.com/powershell/exchange/exchange-online-powershell) - connecting and the REST-based cmdlets.
+- [Exchange folder count worksheet](https://robbzzilla.github.io/mailbox-evidence-checker-demo/#exchange) - pair two redacted folder reports by code and flag folders present on only one side.
 
 ## Security posture and monitoring
 
